@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey there, I'm CyanTurbine21 ✨
 
-<!--
-**CyanTurbine21/CyanTurbine21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · C#
 
-Here are some ideas to get you started:
+> Good evening! Machine learning engineer | hot sauce | Java ☕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a data analyst. There is no place like ~. Based in Winnipeg Canada.
+
+**Which languages do you speak?**
+Speaks French & Indonesian.
+
+**What do you work with?**
+Rust & Linux, Haskell, C#, Elixir, Go, Swift & iOS.
+
+**Any fun fact?**
+I have a folder called misc that I never open.
+
+**What are you working on right now?**
+Building a data pipeline; Around Winnipeg Canada.
+
+**What do you do outside of code?**
+Into tabletop RPGs and plants. Weekends are for side projects and long walks.
